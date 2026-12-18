@@ -99,6 +99,7 @@
 | Lista de entidades | 📘&ensp;Docs | [symbl.cc](https://symbl.cc/es/html-entities/) |
 | Caracteres UNICODE | 🛠️&ensp;Tool | [symbl.cc](https://symbl.cc/es/) |
 | Glyphy: Letras y símbolos | 🛠️&ensp;Tool | [glyphy.io](https://glyphy.io/es) |
+| SpokesX Video SEO Schema Generator | 🛠️&ensp;Tool | [spokesx.com](https://www.spokesx.com/tools/video-seo-schema-generator) |
 | ¿Qué es HTML? | 📝&ensp;Article | [codigofacilito.com](https://codigofacilito.com/articulos/que-es-html) |
 | Stop using so many divs! An intro to semantic HTML | 📝&ensp;Article | [dev.to/kenbellows](https://dev.to/kenbellows/stop-using-so-many-divs-an-intro-to-semantic-html-3i9i) |
 | A short guide to help you pick the correct HTML tag | 📝&ensp;Article | [dev.to/polgarj](https://dev.to/polgarj/a-short-guide-to-help-you-pick-the-correct-html-tag-56l9) |
